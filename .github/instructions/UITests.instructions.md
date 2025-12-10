@@ -17,3 +17,4 @@ applyTo: "**/*playwright*"
 - Execute the test file and iterate until the test passes
 - Include appropriate assertions to verify the expected behavior
 - Structure tests properly with descriptive test titles and comments
+- Prefer using role based locators for better accessibility and maintainability
